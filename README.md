@@ -11,13 +11,31 @@ Curious about energy measurement, technology integration, and homelabbing.
 ## Tech
 
 **Languages & Frameworks**  
-`Java / Spring Boot` `Angular` `Svelte` `Python`
+`Java / Spring Boot` `Python` `Swift` `Angular` `Svelte`
 
 **Infrastructure & Tools**  
-`Docker` `Tailscale` `SSH` `macOS` `Linux`
+`Docker` `TrueNAS` `Caddy` `Tailscale` `Prometheus` `Grafana` `SSH` `macOS` `Linux`
 
 
 ## Projects
+
+### Pulse
+Your Mac's temperatures in the menu bar, and its fans under your control.  
+Native app for Apple silicon with custom fan curves, a built-in stress test and a CLI for SSH. Free and open source.
+
+For when your Mac is running hot and you want a say in it.
+
+🔗 [Explore the project](https://github.com/fstormacq/pulse) · 📦 [Latest release](https://github.com/fstormacq/pulse/releases/latest)
+
+`Swift` `macOS` `CLI`
+
+### Parallel Zip 🚧 *Work in progress*
+A multi-threaded ZIP implementation in Python: split into chunks, compress in parallel, reassemble in order.  
+Because the other CPU cores were just sitting there.
+
+📂 [GitHub](https://github.com/fstormacq/zipr)
+
+`Python` `Multithreading` `Compression`
 
 ### EnergyTracer
 Measures energy consumption of code across hardware platforms (Mac M4, AWS r7i/r7g, etc.).  
@@ -35,10 +53,10 @@ An interactive visual playground for understanding sorting algorithms - see them
 `JavaScript` `Algorithms`
 
 ### Homelab
-Self-hosted infra on a Raspberry Pi + Mac Mini, stitched together with Tailscale.  
-Runs personal services to simplify my life.
+A TrueNAS box + a Mac Mini, stitched together with Tailscale.  
+Services served over HTTPS behind a Caddy reverse proxy (no more "Your connection is not private" 🎉), including Jellyfin, AdGuard and Prometheus/Grafana monitoring.
 
-`Raspberry Pi` `Tailscale` `SSH` `Docker`
+`TrueNAS` `Caddy` `HTTPS` `Tailscale` `Docker`
 
 
 ## 📸 Outside the terminal
