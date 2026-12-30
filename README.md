@@ -1,64 +1,50 @@
 # Hi, I'm Florian 👋
 
-Master's student in Software Engineering @ UNamur.  
-Curious about energy measurement, technology integration, and homelabbing.
+Final-year Master's student in Software Engineering @ UNamur (AI & security).  
+I measure how much energy code wastes, then go home to a server that runs 24/7.
 
 > **Not a developer?**  
 > 1. How did you even get here? 👀  
 > 2. I write things into a computer, sometimes it works.
 
 
-## Tech
-
-**Languages & Frameworks**  
-`Java / Spring Boot` `Python` `Swift` `Angular` `Svelte`
-
-**Infrastructure & Tools**  
-`Docker` `TrueNAS` `Caddy` `Tailscale` `Prometheus` `Grafana` `SSH` `macOS` `Linux`
-
-
 ## Projects
 
 ### Pulse
-Your Mac's temperatures in the menu bar, and its fans under your control.  
-Native app for Apple silicon with custom fan curves, a built-in stress test and a CLI for SSH. Free and open source.
+Some people buy a quieter computer. I wrote a fan controller.  
+Native menu bar app for Apple silicon: temperatures, custom fan curves, a built-in stress test and a CLI for SSH. Free and open source.
 
-For when your Mac is running hot and you want a say in it.
-
-🔗 [Explore the project](https://github.com/fstormacq/pulse) · 📦 [Latest release](https://github.com/fstormacq/pulse/releases/latest)
-
-`Swift` `macOS` `CLI`
-
-### Parallel Zip 🚧 *Work in progress*
-A multi-threaded ZIP implementation in Python: split into chunks, compress in parallel, reassemble in order.  
-Because the other CPU cores were just sitting there.
-
-📂 [GitHub](https://github.com/fstormacq/zipr)
-
-`Python` `Multithreading` `Compression`
+🔗 [Project](https://github.com/fstormacq/pulse) · 📦 [Latest release](https://github.com/fstormacq/pulse/releases/latest)
 
 ### EnergyTracer
-Measures energy consumption of code across hardware platforms (Mac M4, AWS r7i/r7g, etc.).  
-Multi-language support (Python & Java), dataset published on Zenodo, and a merged PR on [creedengo](https://github.com/green-code-initiative/creedengo-python/pull/146).
+Running code over and over to find out how much energy it wastes. Yes, I see the irony.  
+Compares Python and Java across hardware, from a Mac M4 to AWS r7i/r7g. Now part of the Green Code Initiative, and the subject of a paper accepted at GREEN27.
 
-🔗 [Explore the project](https://github.com/green-code-initiative/EnergyTracer)
-
-`Python` `Java` `AWS` `Green IT`
+🔗 [Project](https://github.com/green-code-initiative/EnergyTracer) · 🔀 [Merged creedengo PR](https://github.com/green-code-initiative/creedengo-python/pull/146)
 
 ### Show My Sort
-An interactive visual playground for understanding sorting algorithms - see them in action like never before.
+Sorting was solved decades ago. We made it slower so you can watch.  
+Interactive sorting algorithm visualizer, built as a Bachelor's team project.
 
-🔗 [Live Demo](https://showmysort.stormacq.com) · 📂 [GitHub](https://github.com/UNamurCSFaculty/2425_INFOB318_SMS_01)
+🔗 [Live demo](https://showmysort.stormacq.com) · [Code](https://github.com/UNamurCSFaculty/2425_INFOB318_SMS_01)
 
-`JavaScript` `Algorithms`
+### Parallel Zip 🚧
+ZIP already existed. The other CPU cores were just sitting there.  
+Multi-threaded ZIP in Python: split, compress in parallel, reassemble in order.
+
+🔗 [Code](https://github.com/fstormacq/zipr)
 
 ### Homelab
-A TrueNAS box + a Mac Mini, stitched together with Tailscale.  
-Services served over HTTPS behind a Caddy reverse proxy (no more "Your connection is not private" 🎉), including Jellyfin, AdGuard and Prometheus/Grafana monitoring.
+Enterprise-grade monitoring for an audience of one.  
+TrueNAS and a Mac Mini over Tailscale, with Caddy, Jellyfin, AdGuard, Prometheus and Grafana.
 
-`TrueNAS` `Caddy` `HTTPS` `Tailscale` `Docker`
+
+## Tech
+
+**Enough to be useful:** `Java / Spring Boot` `Python` `Swift` `Angular` `Svelte`  
+**Enough to break my own network:** `Docker` `TrueNAS` `Caddy` `Tailscale` `Prometheus` `Grafana` `AWS`
 
 
 ## 📸 Outside the terminal
 
-Photography: I also shoot things outside of pull requests (no computer required).
+I also take photos. No computer required, which my family finds reassuring.
